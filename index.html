@@ -1,455 +1,282 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-PT">
-
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HTSTZ2RSX0"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-HTSTZ2RSX0');
-    </script>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>FM Maia | Engenharia & Construção</title>
-
-    <link rel="canonical" href="https://www.fmmaia.pt/">
-
-    <!-- FAVICON -->
-    <link rel="icon" type="image/png" href="assets/customcolor_icon_customcolor_background.png">
-
-    <!-- GOOGLE FONT -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --bg: #f5f6f8;
-            --card: #ffffff;
-            --text: #111827;
-            --muted: #6b7280;
-            --accent: #f4a300;
-            --accent-soft: rgba(244, 163, 0, 0.10);
-            --border: #e5e7eb;
-        }
-
-        body{
-            font-family:'Inter', sans-serif;
-            background:
-                radial-gradient(circle at top left, rgba(244,163,0,0.08), transparent 25%),
-                radial-gradient(circle at bottom right, rgba(244,163,0,0.06), transparent 30%),
-                linear-gradient(135deg, #f7f8fa 0%, #eef1f5 100%);
-
-            color:var(--text);
-            overflow-wrap: anywhere;
-
-            min-height:100vh;
-
-            display:flex;
-            flex-direction:column;
-
-            justify-content:center;
-            align-items:center;
-
-            padding:40px 20px;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 920px;
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 28px;
-            padding: 70px 65px;
-            text-align: center;
-            box-shadow:
-                0 20px 60px rgba(15, 23, 42, 0.08),
-                0 4px 14px rgba(15, 23, 42, 0.04);
-            animation: fadeIn 1s ease;
-            position: relative;
-        }
-
-        .container::before {
-            content: "";
-            position: absolute;
-            top: 0px;
-            left: 0;
-            width: 100%;
-            height: 18px;
-            border-radius: 28px 28px 0 0;
-            background: linear-gradient(90deg,
-                    #f4a300,
-                    #ffbf47);
-        }
-
-        .logo {
-            margin-top: 30px;
-            margin-bottom: 100px;
-        }
-
-        .logo img {
-            width: 100%;
-            max-width: 740px;
-            height: auto;
-        }
-
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: var(--accent-soft);
-            color: #b96f00;
-            border: 1px solid rgba(244, 163, 0, 0.20);
-            padding: 10px 18px;
-            border-radius: 999px;
-            font-size: 0.82rem;
-            font-weight: 600;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            margin-bottom: 30px;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            line-height: 1.15;
-            margin-bottom: 24px;
-            font-weight: 700;
-            color: #111827;
-            letter-spacing: -1px;
-        }
-
-        .divider {
-            width: 90px;
-            height: 4px;
-            border-radius: 999px;
-            margin: 0 auto 35px auto;
-            background: linear-gradient(90deg,
-                    transparent,
-                    var(--accent),
-                    transparent);
-        }
-
-        p {
-            color: var(--muted);
-            font-size: 1.08rem;
-            line-height: 1.95;
-            font-weight: 400;
-        }
-
-        .notice {
-            color: var(--muted);
-            font-size: 0.90rem;
-            line-height: 1.95;
-            font-weight: 400;
-        }
-
-        .highlight {
-            color: #111827;
-            font-weight: 600;
-        }
-
-        .loader {
-            width: 54px;
-            height: 54px;
-            margin: 40px auto;
-            border: 3px solid rgba(0, 0, 0, 0.08);
-            border-top: 3px solid var(--accent);
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-        }
-
-        .contact {
-            margin-top: 20px;
-            padding-top: 35px;
-            border-top: 1px solid #eceff3;
-        }
-
-        .contact p {
-            margin-bottom: 0;
-        }
-
-        .contact a {
-            color: #111827;
-            text-decoration: none;
-            font-weight: 600;
-            transition: 0.25s ease;
-        }
-
-        .contact a:hover {
-            color: var(--accent);
-        }
-
-        footer {
-            margin-top: 45px;
-            font-size: 0.82rem;
-            color: #9ca3af;
-            letter-spacing: 0.3px;
-        }
-
-        @keyframes spin {
-            from {
-                transform: rotate(0deg);
-            }
-
-            to {
-                transform: rotate(360deg);
-            }
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(12px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @media(max-width:768px) {
-
-            body {
-                padding: 25px 15px;
-            }
-
-            .container {
-                padding: 50px 28px;
-                border-radius: 22px;
-            }
-
-            h1 {
-                font-size: 2.1rem;
-            }
-
-            p {
-                font-size: 1rem;
-                line-height: 1.8;
-            }
-
-            .logo img {
-                max-width: 340px;
-            }
-
-        }
-
-        /* COOKIES */
-
-        .cookies {
-            margin-top: 40px;
-            padding: 22px 26px;
-            background: #fafafa;
-            border: 1px solid #eceff3;
-            border-radius: 18px;
-        }
-
-        .cookies p {
-            font-size: 0.82rem;
-            line-height: 1.7;
-            color: #6b7280;
-            margin: 0;
-        }
-
-        /* LEGAL GRID */
-
-        .legal-grid{
-            width:100%;
-            max-width:920px;
-
-            display:grid;
-            grid-template-columns:1fr 1fr;
-            gap:24px;
-
-            margin-top:24px;
-            padding:0 20px 40px 20px;
-            text-align: center;
-        }
-
-        /* PRIVACY + TERMS */
-
-        .privacy,
-        .terms {
-            padding: 28px;
-            /*background: #ffffff;
-            border: 1px solid #eceff3;
-            border-radius: 18px;*/
-            text-align: center;
-            height: 100%;
-            font-size: x-small;
-        }
-
-        .privacy h3,
-        .terms h3 {
-            font-size: 1rem;
-            font-weight: 700;
-            color: #111827;
-            margin-bottom: 18px;
-            text-align: center;
-            font-size: small;
-        }
-
-        .privacy p,
-        .terms p {
-            font-size: 0.80rem;
-            line-height: 1.75;
-            color: #6b7280;
-            margin-bottom: 14px;
-            text-align: center;
-            font-size: x-small;
-        }
-
-        .privacy p:last-child,
-        .terms p:last-child {
-            margin-bottom: 0;
-        }
-
-        .privacy a {
-            color: #111827;
-            font-weight: 600;
-            text-decoration: none;
-            transition: 0.25s ease;
-            text-align: center;
-            font-size: x-small;
-        }
-
-        .privacy a:hover {
-            color: #f4a300;
-        }
-
-        /* MOBILE */
-
-        @media(max-width:768px) {
-
-            .legal-grid {
-                grid-template-columns: 1fr;
-            }
-
-        }
-    </style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FM Maia | Engenharia e Construção Civil em Guimarães</title>
+  <meta name="description" content="Empresa familiar de construção civil em Guimarães desde 2001. Construção de edifícios residenciais e não residenciais para particulares e empresas.">
+  <link rel="canonical" href="https://www.fmmaia.pt/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="FM Maia | Engenharia e Construção Civil em Guimarães">
+  <meta property="og:description" content="Desde 2001, construímos edifícios residenciais e não residenciais para particulares e empresas.">
+  <meta property="og:url" content="https://www.fmmaia.pt/">
+  <meta property="og:image" content="https://www.fmmaia.pt/assets/customcolor_icon_customcolor_background.png">
+  <meta property="og:image:alt" content="Símbolo da FM Maia">
+  <link rel="icon" href="/assets/customcolor_icon_customcolor_background.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "FM Maia",
+    "url": "https://www.fmmaia.pt/",
+    "logo": "https://www.fmmaia.pt/assets/customcolor_logo_transparent_background.png",
+    "foundingDate": "2001",
+    "email": "geral@fmmaia.pt",
+    "address": {"@type":"PostalAddress","addressLocality":"Guimarães","addressCountry":"PT"}
+  }
+  </script>
+  <script src="/js/quote.js" defer></script>
+  <script src="/js/main.js" defer></script>
 </head>
-
 <body>
-
-    <div class="container">
-
-        <!-- LOGO -->
-        <div class="logo">
-            <img src="assets/customcolor_logo_transparent_background.png" alt="FM Maia Engenharia & Construção">
-        </div>
-
-        <h1>
-            Engenharia com Rigor.<br>
-            Construção com Precisão.
-        </h1>
-
-        <div class="divider"></div>
-
-        <p>
-            A <span class="highlight">FM Maia | Engenharia & Construção</span>, sediada em Guimarães, esta empresa
-            familiar atua desde 2001 no setor da construção de edifícios residenciais e não residenciais.
-            <br><br>
-
-            Com uma abordagem assente na
-            <span class="highlight">qualidade</span> e
-            <span class="highlight">rigor técnico</span>
-            desenvolvemos projetos de construção civil para clientes particulares e empresariais.
-            <br><br>
-
-            Com uma equipa experiente e foco na excelência, afirmamo-nos como um parceiro de confiança na concretização
-            de soluções construtivas duradouras e de elevado valor.
-        </p>
-        <br><br>
-        <div class="divider"></div>
-
-
-        <div class="badge">
-            Website em Desenvolvimento
-        </div>
-        <p class="notice">O nosso novo website encontra-se atualmente em fase de desenvolvimento.<br>
-            Estaremos online em breve.</p>
-
-        <div class="contact">
-            <p>
-                Entre em contacto connosco:
-
-                <a href="mailto:geral@fmmaia.pt">
-                    geral@fmmaia.pt
-                </a>
-            </p>
-        </div>
-                    <div class="cookies">
-        <p>
-            Este website utiliza cookies técnicos essenciais para garantir o seu correto funcionamento.
-            Ao continuar a navegar, considera-se que aceita a utilização de cookies de acordo com a nossa política de
-            privacidade.
-        </p>
-            </div>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+  </svg>
+  <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+  <header>
+    <div class="wrap bar">
+      <a href="#conteudo"><img src="/assets/customcolor_logo_transparent_background.png" width="3123" height="697" alt="FM Maia — Engenharia e Construção"></a>
+      <nav aria-label="Principal">
+        <a href="#areas">Áreas de atuação</a>
+        <a href="#empresa">A empresa</a>
+        <a class="contact-link" href="#contacto">Contactos <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
     </div>
-
-<div class="legal-grid">
-            <!-- PRIVACIDADE -->
-            <div class="privacy">
-                <h3>Política de Privacidade</h3>
-
-                <p>
-                    A FM Maia compromete-se a proteger a privacidade e os dados pessoais dos utilizadores deste website.
-                </p>
-
-                <p>
-                    Os dados eventualmente fornecidos através de contacto por e-mail serão utilizados exclusivamente
-                    para resposta aos pedidos efetuados, não sendo partilhados com terceiros.
-                </p>
-
-                <p>
-                    Este website poderá utilizar cookies técnicos essenciais para garantir o seu correto funcionamento e
-                    melhorar a experiência de navegação.
-                </p>
-
-                <p>
-                    Para qualquer questão relacionada com privacidade ou tratamento de dados, poderá contactar-nos
-                    através do endereço:
-                    <a href="mailto:geral@fmmaia.pt">geral@fmmaia.pt</a>
-                </p>
-            </div>
-
-            <!-- TERMOS -->
-            <div class="terms">
-                <h3>Termos e Condições</h3>
-
-                <p>
-                    O acesso e utilização deste website pressupõem a aceitação dos presentes termos e condições.
-                </p>
-
-                <p>
-                    Todo o conteúdo disponibilizado neste website, incluindo textos, imagens e elementos gráficos,
-                    encontra-se protegido pela legislação aplicável.
-                </p>
-
-                <p>
-                    A FM Maia reserva-se o direito de alterar ou atualizar conteúdos deste website sem aviso prévio.
-                </p>
-
-                <p>
-                    Apesar de todos os esforços para garantir a exatidão da informação disponibilizada, a FM Maia não
-                    garante a inexistência de erros ou omissões.
-                </p>
-            </div>
+  </header>
+  <main id="conteudo">
+    <section class="wrap hero" aria-labelledby="titulo">
+      <div class="intro">
+        <p class="label">Guimarães <span>·</span> Desde 2001</p>
+        <h1 id="titulo">Engenharia com rigor<span>.</span><br>Construção com precisão<span>.</span></h1>
+        <p class="lead">Construção civil para particulares e empresas, de edifícios residenciais a espaços de trabalho.</p>
+        <a class="cta" href="mailto:geral@fmmaia.pt?subject=Pedido%20de%20or%C3%A7amento">Pedir orçamento por email <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <svg class="drawing" viewBox="0 0 620 490" aria-hidden="true" fill="none" stroke="#262622" stroke-linejoin="round" stroke-width="1.25">
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#e6e5df" stroke-width=".8"/></pattern>
+  <pattern id="shade" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" stroke="#777770" stroke-width=".75"/></pattern>
+  <pattern id="slats" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M1 0V6" stroke="#282720" stroke-width="1.6"/></pattern>
+</defs>
+<path fill="url(#grid)" stroke="none" d="M20 20h580v450H20z"/>
+<circle cx="439" cy="155" r="118" fill="#f4a005" stroke="none"/>
+<g stroke="#908f86" stroke-width=".8" stroke-dasharray="6 4">
+<path d="M78 40v365M368 19v447M550 66v336M10 304l580-135M29 151l557 193M20 369l553-129M14 78l590 204"/>
+</g>
+<path d="M18 399 365 470 607 384 370 329Z" fill="#e8e8e2" stroke="none"/>
+<polygon fill="#e2e2dc" points="368.4,439.2 572.4,352.8 572.4,346.8 368.4,433.2"/>
+<polygon fill="#fff" points="368.4,439.2 54.8,364.0 54.8,358.0 368.4,433.2"/>
+<polygon fill="#fff" points="368.4,433.2 54.8,358.0 258.8,271.6 572.4,346.8"/>
+<polygon fill="#cccfcf" points="373.6,410.2 514.7,350.5 514.7,250.5 373.6,310.2"/>
+<polygon fill="#e6e7e4" points="373.6,410.2 133.5,352.7 133.5,252.7 373.6,310.2"/>
+<polygon fill="#fff" points="373.6,310.2 133.5,252.7 274.6,192.9 514.7,250.5"/>
+<path d="M343.6,403.0 343.6,303.0"/>
+<path d="M313.5,395.8 313.5,295.8"/>
+<path d="M283.5,388.6 283.5,288.6"/>
+<path d="M253.5,381.5 253.5,281.5"/>
+<path d="M223.5,374.3 223.5,274.3"/>
+<path d="M193.5,367.1 193.5,267.1"/>
+<path d="M163.5,359.9 163.5,259.9"/>
+<path d="M397.1,400.3 397.1,300.3"/>
+<path d="M420.6,390.3 420.6,290.3"/>
+<path d="M444.1,380.4 444.1,280.4"/>
+<path d="M467.6,370.4 467.6,270.4"/>
+<path d="M491.2,360.4 491.2,260.4"/>
+<path d="M133.5,264.7 373.6,322.2"/>
+<path d="M373.6,322.2 514.7,262.5"/>
+<polygon fill="url(#shade)" points="197.8,374.8 355.0,308.2 355.0,207.2 197.8,273.8"/>
+<polygon fill="#fcfcfa" points="197.8,374.8 106.6,353.0 106.6,252.0 197.8,273.8"/>
+<polygon fill="#fff" points="197.8,273.8 106.6,252.0 263.9,185.4 355.0,207.2"/>
+<polygon fill="#454541" points="304.4,399.9 311.2,397.0 311.2,299.0 304.4,301.9"/>
+<polygon fill="#282823" points="304.4,399.9 252.5,387.4 252.5,289.4 304.4,301.9"/>
+<polygon fill="#fff" points="304.4,301.9 252.5,289.4 259.3,286.5 311.2,299.0"/>
+<polygon fill="#181818" points="296.7,398.6 297.6,398.2 297.6,306.2 296.7,306.6"/>
+<polygon fill="#f4a005" points="296.7,398.6 258.5,389.4 258.5,297.4 296.7,306.6"/>
+<polygon fill="#fff" points="296.7,306.6 258.5,297.4 259.4,297.1 297.6,306.2"/>
+<path d="M290.0,360.5 290.0,342.5"/>
+<polygon fill="#888" points="365.7,420.7 374.2,417.1 374.2,316.1 365.7,319.7"/>
+<polygon fill="#fff" points="365.7,420.7 357.8,418.9 357.8,317.9 365.7,319.7"/>
+<polygon fill="#fff" points="365.7,319.7 357.8,317.9 366.3,314.3 374.2,316.1"/>
+<polygon fill="#888" points="210.8,383.6 219.3,380.0 219.3,279.0 210.8,282.6"/>
+<polygon fill="#fff" points="210.8,383.6 203.0,381.7 203.0,280.7 210.8,282.6"/>
+<polygon fill="#fff" points="210.8,282.6 203.0,280.7 211.5,277.1 219.3,279.0"/>
+<polygon fill="#888" points="107.9,358.9 116.4,355.3 116.4,254.3 107.9,257.9"/>
+<polygon fill="#fff" points="107.9,358.9 100.1,357.1 100.1,256.1 107.9,257.9"/>
+<polygon fill="#fff" points="107.9,257.9 100.1,256.1 108.6,252.5 116.4,254.3"/>
+<polygon fill="#e7e7e1" points="369.8,326.8 558.5,246.9 558.5,231.9 369.8,311.8"/>
+<polygon fill="#fff" points="369.8,326.8 75.8,256.3 75.8,241.3 369.8,311.8"/>
+<polygon fill="#fff" points="369.8,311.8 75.8,241.3 264.5,161.4 558.5,231.9"/>
+<polygon fill="#cccfcf" points="367.3,300.5 513.5,238.6 513.5,139.6 367.3,201.5"/>
+<polygon fill="#e6e7e4" points="367.3,300.5 108.6,238.5 108.6,139.5 367.3,201.5"/>
+<polygon fill="#fff" points="367.3,201.5 108.6,139.5 254.8,77.5 513.5,139.6"/>
+<path d="M334.9,292.7 334.9,193.7"/>
+<path d="M302.6,285.0 302.6,186.0"/>
+<path d="M270.3,277.2 270.3,178.2"/>
+<path d="M237.9,269.5 237.9,170.5"/>
+<path d="M205.6,261.7 205.6,162.7"/>
+<path d="M173.3,254.0 173.3,155.0"/>
+<path d="M140.9,246.2 140.9,147.2"/>
+<path d="M391.7,290.2 391.7,191.2"/>
+<path d="M416.0,279.9 416.0,180.9"/>
+<path d="M440.4,269.5 440.4,170.5"/>
+<path d="M464.8,259.2 464.8,160.2"/>
+<path d="M489.1,248.9 489.1,149.9"/>
+<path d="M108.6,151.5 367.3,213.5"/>
+<path d="M367.3,213.5 513.5,151.6"/>
+<polygon fill="url(#shade)" points="163.1,258.3 328.8,188.1 328.8,89.1 163.1,159.3"/>
+<polygon fill="#fcfcfa" points="163.1,258.3 81.7,238.8 81.7,139.8 163.1,159.3"/>
+<polygon fill="#fff" points="163.1,159.3 81.7,139.8 247.5,69.6 328.8,89.1"/>
+<polygon fill="#676761" points="165.1,259.4 178.7,253.6 178.7,154.6 165.1,160.4"/>
+<polygon fill="#fff" points="165.1,259.4 156.3,257.2 156.3,158.2 165.1,160.4"/>
+<polygon fill="#fff" points="165.1,160.4 156.3,158.2 169.9,152.5 178.7,154.6"/>
+<polygon fill="#f4a005" points="454.5,274.6 544.6,236.5 544.6,136.5 454.5,174.6"/>
+<polygon fill="#f4a005" points="454.5,274.6 433.9,269.7 433.9,169.7 454.5,174.6"/>
+<polygon fill="#fff" points="454.5,174.6 433.9,169.7 524.0,131.5 544.6,136.5"/>
+<polygon fill="url(#slats)" points="454.5,274.6 544.6,236.5 544.6,137.5 454.5,175.6"/>
+<polygon fill="#e1e1dc" points="373.8,308.8 454.5,274.6 454.5,175.6 373.8,209.8"/>
+<polygon fill="#fff" points="373.8,308.8 367.9,307.4 367.9,208.4 373.8,209.8"/>
+<polygon fill="#fff" points="373.8,209.8 367.9,208.4 448.6,174.2 454.5,175.6"/>
+<polygon fill="#ddd" points="372.0,309.5 384.8,304.1 384.8,205.1 372.0,210.5"/>
+<polygon fill="#f4a005" points="372.0,309.5 309.3,294.5 309.3,195.5 372.0,210.5"/>
+<polygon fill="#fff" points="372.0,210.5 309.3,195.5 322.1,190.1 384.8,205.1"/>
+<polygon fill="url(#slats)" points="372.0,309.5 309.3,294.5 309.3,195.5 372.0,210.5"/>
+<polygon fill="#e7e7e1" points="369.8,212.8 558.5,132.9 558.5,117.9 369.8,197.8"/>
+<polygon fill="#fff" points="369.8,212.8 75.8,142.3 75.8,127.3 369.8,197.8"/>
+<polygon fill="#fff" points="369.8,197.8 75.8,127.3 264.5,47.4 558.5,117.9"/>
+<polygon fill="#f7f7f4" points="368.2,190.7 97.7,125.8 266.0,54.5 536.5,119.4"/>
+<polygon fill="url(#shade)" points="368.2,190.7 97.7,125.8 266.0,54.5 266.3,60.2 113.3,125.0"/>
+<path d="M266.3,60.2 528.0,123.0"/>
+<polygon fill="#999" points="276.4,424.2 284.9,420.6 284.9,418.6 276.4,422.2"/>
+<polygon fill="#fff" points="276.4,424.2 195.0,404.7 195.0,402.7 276.4,422.2"/>
+<polygon fill="#fff" points="276.4,422.2 195.0,402.7 203.5,399.1 284.9,418.6"/>
+<polygon fill="#999" points="284.0,419.0 292.5,415.4 292.5,413.4 284.0,417.0"/>
+<polygon fill="#fff" points="284.0,419.0 202.7,399.5 202.7,397.5 284.0,417.0"/>
+<polygon fill="#fff" points="284.0,417.0 202.7,397.5 211.2,393.9 292.5,413.4"/>
+<polygon fill="#999" points="291.7,413.7 300.2,410.1 300.2,408.1 291.7,411.7"/>
+<polygon fill="#fff" points="291.7,413.7 210.3,394.2 210.3,392.2 291.7,411.7"/>
+<polygon fill="#fff" points="291.7,411.7 210.3,392.2 218.8,388.6 300.2,408.1"/>
+<g stroke-width=".9">
+<path d="M30 90v250m-7-250h35m-35 250h35M25 95l10-10M25 345l10-10M25 217l10-10M24 212h27"/>
+<path d="M58 372 373 448l211-89M60 363v17m310 58v20m211-108v20"/>
+<path d="M36 40h14m-7-7v14M560 34h14m-7-7v14M44 434h14m-7-7v14M566 430h14m-7-7v14"/>
+</g></svg>
+    </section>
+    <section id="areas" class="areas">
+      <div class="wrap">
+        <h2 class="label">Áreas de atuação</h2>
+        <div class="columns">
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 64 64"><path d="M4 53h55M9 53V26L30 9l21 17v27M30 9l9 1 19 16v27M9 26h42l7 0M16 53V34h10v19m6-18h12v10H32z"/><path class="accent" d="M4 25 30 4l25 21"/></svg>
+            <div><h3>Construção residencial</h3><p>Moradias e edifícios de habitação coletiva, com atenção ao conforto e à durabilidade dos materiais.</p></div>
+          </article>
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 64 64"><path d="M3 54h58M8 54V14l29-5v45M37 18l19 5v31M14 21l17-3M14 29l17-2M14 37l17-1M15 54V44h15v10M43 29l8 1m-8 7h8m-8 8h8"/><path class="accent" d="M5 10 38 4l20 6"/></svg>
+            <div><h3>Construção não residencial</h3><p>Edifícios para atividades empresariais, adaptados às necessidades de cada negócio.</p></div>
+          </article>
         </div>
-    <footer>
-        © 2026 FM Maia Engenharia & Construção — Todos os direitos reservados<br>
-        Website by <a href="https://christophesilva.com" target="_blank" rel="noopener">christophesilva.com</a>
-    </footer>
+      </div>
+    </section>
+    <section class="wrap columns about" id="empresa">
+      <div><p class="label">A empresa</p><h2>Uma empresa familiar de Guimarães.</h2></div>
+      <div><p>A FM Maia atua na construção civil desde 2001. Trabalhamos com clientes particulares e empresariais na construção de edifícios residenciais e não residenciais.</p>
+      <p>Aliamos a experiência da nossa equipa ao rigor técnico na execução de cada projeto, com especial atenção à qualidade dos acabamentos.</p></div>
+    </section>
+    <section id="contacto" aria-labelledby="pedido">
+      <div class="wrap quote-layout">
+        <div class="quote-intro">
+          <p class="label">Pedido de orçamento</p>
+          <h2 id="pedido">Tem um projeto em mente?</h2>
+          <p>Indique onde pretende construir e o que tem em mente. Estes detalhes ajudam-nos a avaliar o projeto e a preparar o primeiro contacto.</p>
+          <p>Prefere escrever-nos diretamente?</p>
+          <a href="mailto:geral@fmmaia.pt">geral@fmmaia.pt <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="quote-card">
+          <p class="test-note" id="quote-unavailable"><strong>Formulário temporariamente indisponível.</strong><br>Envie o seu pedido para <a href="mailto:geral@fmmaia.pt?subject=Pedido%20de%20or%C3%A7amento">geral@fmmaia.pt</a>.</p>
+          <form id="quote" method="post">
+            <fieldset disabled aria-labelledby="quote-title" aria-describedby="quote-unavailable">
+            <p class="test-note" hidden><strong>Modo de teste</strong> · Use dados fictícios. Nada será enviado ou guardado.</p>
+            <h3 id="quote-title">Conte-nos sobre a obra</h3>
+            <p class="hint">Os campos com * são obrigatórios.</p>
+            <div class="quote-fields">
+              <label>Nome *
+                <input name="name" autocomplete="name" maxlength="100" required>
+              </label>
+              <label>Email *
+                <input name="email" type="email" autocomplete="email" maxlength="254" required>
+              </label>
+              <label>Telefone
+                <input name="phone" type="tel" autocomplete="tel" placeholder="+351" maxlength="25">
+              </label>
+              <label>Localidade da obra *
+                <input name="locality" maxlength="120" placeholder="Ex. Guimarães" required>
+              </label>
+              <label class="wide">Tipo de projeto *
+                <select name="projectType" required>
+                  <option value="">Selecione uma opção</option>
+                  <option value="house">Construção de moradia</option>
+                  <option value="residential">Edifício residencial</option>
+                  <option value="non_residential">Construção não residencial</option>
+                  <option value="other">Outro projeto</option>
+                </select>
+              </label>
+              <label>Área prevista (m²)
+                <input name="areaM2" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Ex. 180">
+              </label>
+              <label>Início previsto
+                <select name="start">
+                  <option value="">Por definir</option>
+                  <option value="0-3">Nos próximos 3 meses</option>
+                  <option value="3-6">Daqui a 3 a 6 meses</option>
+                  <option value="6-12">Daqui a 6 a 12 meses</option>
+                  <option value="12+">Daqui a mais de um ano</option>
+                </select>
+              </label>
+              <label class="wide">Descrição do projeto *
+                <textarea name="description" rows="4" maxlength="3000" placeholder="Ex. Moradia de dois pisos, com terreno e projeto de arquitetura aprovado." required></textarea>
+              </label>
+            </div>
+            <div hidden><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <p class="hint">Consulte a <a href="#privacidade">política de privacidade</a>.</p>
+            <label class="test-failure" hidden><input type="checkbox"> Simular falha no envio</label>
+            <p role="alert"></p>
+            <button type="submit" class="cta" disabled>Enviar pedido de orçamento</button>
+            </fieldset>
+          </form>
+          <div class="result" hidden>
+            <h3 tabindex="-1"></h3>
+            <p></p>
+            <details hidden>
+              <summary>Ver dados preparados para a integração</summary>
+              <pre></pre>
+            </details>
+            <button type="button">Novo pedido</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="bar"><span>© 2026 FM Maia Engenharia &amp; Construção</span>
+      <div class="links"><a href="#privacidade">Privacidade</a><a href="#termos">Termos</a><a href="#cookies">Cookies</a></div>
+    </div>
+    <details id="privacidade">
+      <summary>Política de privacidade</summary>
+      <p>A FM Maia utiliza os dados fornecidos por email ou no formulário de orçamento para responder ao seu pedido. Para questões sobre o tratamento dos seus dados, escreva para <a href="mailto:geral@fmmaia.pt">geral@fmmaia.pt</a>.</p>
+      <p>O site está alojado no GitHub Pages. Se autorizar as estatísticas, o Google Analytics recebe dados de navegação, como as páginas visitadas e informações sobre o dispositivo. Pode alterar a sua escolha em Cookies.</p>
+    </details>
+    <details id="termos">
+      <summary>Termos e condições</summary>
+      <p>O acesso e a utilização deste site pressupõem a aceitação dos presentes termos. Os textos, imagens e elementos gráficos estão protegidos pela legislação aplicável.</p>
+      <p>A FM Maia pode atualizar os conteúdos sem aviso prévio. Apesar dos esforços para garantir a exatidão da informação, podem ocorrer erros ou omissões.</p>
+    </details>
+    <details id="cookies">
+      <summary>Preferências de cookies</summary>
+      <p>As estatísticas são opcionais. Só carregamos o Google Analytics com a sua autorização. Guardamos a escolha neste navegador para futuras visitas. Pode alterá-la aqui a qualquer momento.</p>
+      <div class="choices" hidden><button data-choice="no">Recusar estatísticas</button><button data-choice="yes">Aceitar estatísticas</button></div>
+      <p role="status">Estatísticas desativadas.</p>
+    </details>
+    <div class="bar credit"><span>Site em desenvolvimento</span><a href="https://christophesilva.com">Website por Christophe Silva</a></div>
+  </footer>
 </body>
-
 </html>
