@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FM Maia | Engenharia e Construção Civil em Guimarães</title>
-  <meta name="description" content="Empresa familiar de construção civil em Guimarães desde 2001. Construção de edifícios residenciais e não residenciais para particulares e empresas.">
+  <meta name="description" content="Com sede em Guimarães, a FM Maia constrói moradias e edifícios residenciais e não residenciais nos distritos de Braga e do Porto. Peça um orçamento.">
   <link rel="canonical" href="https://www.fmmaia.pt/">
+  <meta property="og:site_name" content="FM Maia">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_PT">
   <meta property="og:title" content="FM Maia | Engenharia e Construção Civil em Guimarães">
-  <meta property="og:description" content="Desde 2001, construímos edifícios residenciais e não residenciais para particulares e empresas.">
+  <meta property="og:description" content="Com sede em Guimarães, a FM Maia constrói moradias e edifícios residenciais e não residenciais nos distritos de Braga e do Porto. Peça um orçamento.">
   <meta property="og:url" content="https://www.fmmaia.pt/">
   <meta property="og:image" content="https://www.fmmaia.pt/assets/customcolor_icon_customcolor_background.png">
   <meta property="og:image:alt" content="Símbolo da FM Maia">
@@ -19,12 +20,48 @@
   {
     "@context": "https://schema.org",
     "@type": "GeneralContractor",
+    "@id": "https://www.fmmaia.pt/#empresa",
     "name": "FM Maia",
+    "alternateName": "FM Maia Engenharia e Construção",
+    "description": "Empresa familiar de construção civil com sede em Guimarães. Constrói edifícios residenciais e não residenciais nos distritos de Braga e do Porto.",
     "url": "https://www.fmmaia.pt/",
     "logo": "https://www.fmmaia.pt/assets/customcolor_logo_transparent_background.png",
     "foundingDate": "2001",
     "email": "geral@fmmaia.pt",
-    "address": {"@type":"PostalAddress","addressLocality":"Guimarães","addressCountry":"PT"}
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guimarães",
+      "addressRegion": "Braga",
+      "addressCountry": "PT"
+    },
+    "areaServed": [
+      {"@type": "AdministrativeArea", "name": "Distrito de Braga"},
+      {"@type": "AdministrativeArea", "name": "Distrito do Porto"}
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Serviços de construção civil",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Construção residencial",
+            "description": "Construção de moradias e edifícios de habitação coletiva.",
+            "provider": {"@id": "https://www.fmmaia.pt/#empresa"}
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Construção não residencial",
+            "description": "Construção de edifícios para atividades empresariais.",
+            "provider": {"@id": "https://www.fmmaia.pt/#empresa"}
+          }
+        }
+      ]
+    }
   }
   </script>
   <script src="/js/quote.js" defer></script>
@@ -50,7 +87,7 @@
       <div class="intro">
         <p class="label">Guimarães <span>·</span> Desde 2001</p>
         <h1 id="titulo">Engenharia com rigor<span>.</span><br>Construção com precisão<span>.</span></h1>
-        <p class="lead">Construção civil para particulares e empresas, de edifícios residenciais a espaços de trabalho.</p>
+        <p class="lead">A FM Maia é uma empresa familiar de Guimarães. Construímos moradias, edifícios de habitação coletiva e espaços de trabalho para particulares e empresas.</p>
         <a class="cta" href="mailto:geral@fmmaia.pt?subject=Pedido%20de%20or%C3%A7amento">Pedir orçamento por email <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <svg class="drawing" viewBox="0 0 620 490" aria-hidden="true" fill="none" stroke="#262622" stroke-linejoin="round" stroke-width="1.25">
@@ -179,7 +216,7 @@
     </section>
     <section class="wrap columns about" id="empresa">
       <div><p class="label">A empresa</p><h2>Uma empresa familiar de Guimarães.</h2></div>
-      <div><p>A FM Maia atua na construção civil desde 2001. Trabalhamos com clientes particulares e empresariais na construção de edifícios residenciais e não residenciais.</p>
+      <div><p>A FM Maia tem sede em Guimarães e trabalha na construção civil desde 2001. Realizamos obras de construção residencial e não residencial nos distritos de Braga e do Porto.</p>
       <p>Aliamos a experiência da nossa equipa ao rigor técnico na execução de cada projeto, com especial atenção à qualidade dos acabamentos.</p></div>
     </section>
     <section id="contacto" aria-labelledby="pedido">
@@ -187,7 +224,7 @@
         <div class="quote-intro">
           <p class="label">Pedido de orçamento</p>
           <h2 id="pedido">Tem um projeto em mente?</h2>
-          <p>Indique onde pretende construir e o que tem em mente. Estes detalhes ajudam-nos a avaliar o projeto e a preparar o primeiro contacto.</p>
+          <p>Para pedir um orçamento, indique o concelho da obra, o tipo de edifício e, se já souber, a área prevista e a data de início.</p>
           <p>Prefere escrever-nos diretamente?</p>
           <a href="mailto:geral@fmmaia.pt">geral@fmmaia.pt <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
@@ -276,7 +313,7 @@
       <div class="choices" hidden><button data-choice="no">Recusar estatísticas</button><button data-choice="yes">Aceitar estatísticas</button></div>
       <p role="status">Estatísticas desativadas.</p>
     </details>
-    <div class="bar credit"><span>Site em desenvolvimento</span><a href="https://christophesilva.com">Website por Christophe Silva</a></div>
+    <div class="bar credit"><span>Guimarães, Portugal</span><a href="https://christophesilva.com">Website por Christophe Silva</a></div>
   </footer>
 </body>
 </html>
