@@ -2,7 +2,7 @@
 
 [Visit www.fmmaia.pt](https://www.fmmaia.pt/)
 
-A side project for FM Maia, a family-run construction company in Guimarães, Portugal. The single-page site introduces the company in European Portuguese, describes its residential and non-residential construction work, and lets visitors request a quote by email.
+A side project for FM Maia, a family-run construction company in Guimarães, Portugal. The single-page site introduces the company in European Portuguese, describes its residential and non-residential construction work, and lets visitors contact the company by email.
 
 ## Run locally
 
@@ -14,16 +14,6 @@ python3 -m http.server 4002 --bind 127.0.0.1
 
 Open [the local site](http://127.0.0.1:4002/). Serving the repository root keeps paths such as `/css/style.css` and `/assets/` working.
 
-## Test quote requests
-
-The live site uses a `mailto:` link. **Pedir orçamento por email** opens the visitor’s email app with the recipient and subject filled in. The website itself does not send the message.
-
-To try the form without sending email, open the [local simulator](http://127.0.0.1:4002/?simular=1#contacto). It requires a local hostname, port `4002` and the query parameter `simular=1`. Use fictional details.
-
-1. Submit an incomplete form to check field validation.
-2. Fill in the required fields, select **Simular falha no envio** and submit. Check that the form displays an error.
-3. Clear the checkbox and retry. The confirmation should read **Simulação concluída**.
-
 ## Where to make changes
 
 | File | Purpose |
@@ -31,7 +21,6 @@ To try the form without sending email, open the [local simulator](http://127.0.0
 | [index.html](index.html) | Page content, contact links, inline illustrations and structured data |
 | [css/style.css](css/style.css) | Layout, typography and responsive styles |
 | [js/main.js](js/main.js) | Footer navigation, cookie preferences and analytics |
-| [js/quote.js](js/quote.js) | Quote form validation, submission states and local simulation |
 | [assets/](assets/) | Company logo and site icon |
 | [robots.txt](robots.txt) and [sitemap.xml](sitemap.xml) | Search engine discovery |
 

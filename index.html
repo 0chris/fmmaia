@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FM Maia | Engenharia e Construção Civil em Guimarães</title>
-  <meta name="description" content="Com sede em Guimarães, a FM Maia constrói moradias e edifícios residenciais e não residenciais nos distritos de Braga e do Porto. Peça um orçamento.">
+  <meta name="description" content="Com sede em Guimarães, a FM Maia constrói moradias e edifícios residenciais e não residenciais nos distritos de Braga e do Porto.">
   <link rel="canonical" href="https://www.fmmaia.pt/">
   <meta property="og:site_name" content="FM Maia">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_PT">
   <meta property="og:title" content="FM Maia | Engenharia e Construção Civil em Guimarães">
-  <meta property="og:description" content="Com sede em Guimarães, a FM Maia constrói moradias e edifícios residenciais e não residenciais nos distritos de Braga e do Porto. Peça um orçamento.">
+  <meta property="og:description" content="Com sede em Guimarães, a FM Maia constrói moradias e edifícios residenciais e não residenciais nos distritos de Braga e do Porto.">
   <meta property="og:url" content="https://www.fmmaia.pt/">
   <meta property="og:image" content="https://www.fmmaia.pt/assets/customcolor_icon_customcolor_background.png">
   <meta property="og:image:alt" content="Símbolo da FM Maia">
@@ -64,7 +64,6 @@
     }
   }
   </script>
-  <script src="/js/quote.js" defer></script>
   <script src="/js/main.js" defer></script>
 </head>
 <body>
@@ -88,7 +87,7 @@
         <p class="label">Guimarães <span>·</span> Desde 2001</p>
         <h1 id="titulo">Engenharia com rigor<span>.</span><br>Construção com precisão<span>.</span></h1>
         <p class="lead">A FM Maia é uma empresa familiar de Guimarães. Construímos moradias, edifícios de habitação coletiva e espaços de trabalho para particulares e empresas.</p>
-        <a class="cta" href="mailto:geral@fmmaia.pt?subject=Pedido%20de%20or%C3%A7amento">Pedir orçamento por email <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="cta" href="#contacto">Contacte-nos <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <svg class="drawing" viewBox="0 0 620 490" aria-hidden="true" fill="none" stroke="#262622" stroke-linejoin="round" stroke-width="1.25">
 <defs>
@@ -219,87 +218,34 @@
       <div><p>A FM Maia tem sede em Guimarães e trabalha na construção civil desde 2001. Realizamos obras de construção residencial e não residencial nos distritos de Braga e do Porto.</p>
       <p>Aliamos a experiência da nossa equipa ao rigor técnico na execução de cada projeto, com especial atenção à qualidade dos acabamentos.</p></div>
     </section>
-    <section id="contacto" aria-labelledby="pedido">
-      <div class="wrap quote-layout">
-        <div class="quote-intro">
-          <p class="label">Pedido de orçamento</p>
-          <h2 id="pedido">Tem um projeto em mente?</h2>
-          <p>Para pedir um orçamento, indique o concelho da obra, o tipo de edifício e, se já souber, a área prevista e a data de início.</p>
-          <p>Prefere escrever-nos diretamente?</p>
-          <a href="mailto:geral@fmmaia.pt">geral@fmmaia.pt <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <section id="contacto" aria-labelledby="contacto-titulo">
+      <div class="wrap columns">
+        <div>
+          <h2 id="contacto-titulo">Fale connosco</h2>
+          <a class="email" href="mailto:geral@fmmaia.pt">geral@fmmaia.pt <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <address>Rua Espírito Santo, 416<br>Sande, Guimarães</address>
+          <a class="external" href="https://maps.app.goo.gl/H4kXRpRDD8bdc29X7">Abrir no Google Maps <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        <div class="quote-card">
-          <p class="test-note" id="quote-unavailable"><strong>Formulário temporariamente indisponível.</strong><br>Envie o seu pedido para <a href="mailto:geral@fmmaia.pt?subject=Pedido%20de%20or%C3%A7amento">geral@fmmaia.pt</a>.</p>
-          <form id="quote" method="post">
-            <fieldset disabled aria-labelledby="quote-title" aria-describedby="quote-unavailable">
-            <p class="test-note" hidden><strong>Modo de teste</strong> · Use dados fictícios. Nada será enviado ou guardado.</p>
-            <h3 id="quote-title">Conte-nos sobre a obra</h3>
-            <p class="hint">Os campos com * são obrigatórios.</p>
-            <div class="quote-fields">
-              <label>Nome *
-                <input name="name" autocomplete="name" maxlength="100" required>
-              </label>
-              <label>Email *
-                <input name="email" type="email" autocomplete="email" maxlength="254" required>
-              </label>
-              <label>Telefone
-                <input name="phone" type="tel" autocomplete="tel" placeholder="+351" maxlength="25">
-              </label>
-              <label>Localidade da obra *
-                <input name="locality" maxlength="120" placeholder="Ex. Guimarães" required>
-              </label>
-              <label class="wide">Tipo de projeto *
-                <select name="projectType" required>
-                  <option value="">Selecione uma opção</option>
-                  <option value="house">Construção de moradia</option>
-                  <option value="residential">Edifício residencial</option>
-                  <option value="non_residential">Construção não residencial</option>
-                  <option value="other">Outro projeto</option>
-                </select>
-              </label>
-              <label>Área prevista (m²)
-                <input name="areaM2" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Ex. 180">
-              </label>
-              <label>Início previsto
-                <select name="start">
-                  <option value="">Por definir</option>
-                  <option value="0-3">Nos próximos 3 meses</option>
-                  <option value="3-6">Daqui a 3 a 6 meses</option>
-                  <option value="6-12">Daqui a 6 a 12 meses</option>
-                  <option value="12+">Daqui a mais de um ano</option>
-                </select>
-              </label>
-              <label class="wide">Descrição do projeto *
-                <textarea name="description" rows="4" maxlength="3000" placeholder="Ex. Moradia de dois pisos, com terreno e projeto de arquitetura aprovado." required></textarea>
-              </label>
-            </div>
-            <div hidden><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-            <p class="hint">Consulte a <a href="#privacidade">política de privacidade</a>.</p>
-            <label class="test-failure" hidden><input type="checkbox"> Simular falha no envio</label>
-            <p role="alert"></p>
-            <button type="submit" class="cta" disabled>Enviar pedido de orçamento</button>
-            </fieldset>
-          </form>
-          <div class="result" hidden>
-            <h3 tabindex="-1"></h3>
-            <p></p>
-            <details hidden>
-              <summary>Ver dados preparados para a integração</summary>
-              <pre></pre>
-            </details>
-            <button type="button">Novo pedido</button>
-          </div>
-        </div>
+        <iframe title="Localização da FM Maia em Sande, Guimarães" loading="lazy"
+          src="https://www.google.com/maps?q=41.5076023,-8.3503833&amp;z=16&amp;hl=pt-PT&amp;output=embed"
+          referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
     </section>
   </main>
   <footer class="wrap">
-    <div class="bar"><span>© 2026 FM Maia Engenharia &amp; Construção</span>
-      <div class="links"><a href="#privacidade">Privacidade</a><a href="#termos">Termos</a><a href="#cookies">Cookies</a></div>
+    <div class="bar footer-info">
+      <div>
+        <span>© 2026 FM Maia Engenharia &amp; Construção</span>
+        <div class="links"><a href="#privacidade">Privacidade</a><a href="#termos">Termos</a><a href="#cookies">Cookies</a></div>
+      </div>
+      <a id="reclamacoes" href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener">
+        <img src="/assets/livro-reclamacoes.png" width="164" height="30" alt="Livro de Reclamações Eletrónico (abre num novo separador)">
+      </a>
     </div>
     <details id="privacidade">
       <summary>Política de privacidade</summary>
-      <p>A FM Maia utiliza os dados fornecidos por email ou no formulário de orçamento para responder ao seu pedido. Para questões sobre o tratamento dos seus dados, escreva para <a href="mailto:geral@fmmaia.pt">geral@fmmaia.pt</a>.</p>
+      <p>A FM Maia utiliza os dados fornecidos por email para responder ao seu pedido. Para questões sobre o tratamento dos seus dados, escreva para <a href="mailto:geral@fmmaia.pt">geral@fmmaia.pt</a>.</p>
+      <p>Ao carregar o mapa, o navegador comunica com o Google Maps.</p>
       <p>O site está alojado no GitHub Pages. Se autorizar as estatísticas, o Google Analytics recebe dados de navegação, como as páginas visitadas e informações sobre o dispositivo. Pode alterar a sua escolha em Cookies.</p>
     </details>
     <details id="termos">
